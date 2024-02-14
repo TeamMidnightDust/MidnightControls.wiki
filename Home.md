@@ -1,2 +1,1 @@
-Welcome to the MidnightControls wiki!
-Everything here is Work in Progress.
+The MidnightControls Wiki can now be found here: https://www.midnightdust.eu/wiki/midnightcontrols/
